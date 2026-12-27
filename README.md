@@ -1,10 +1,12 @@
 # Qingping Air Monitor 2 × SmartThings
 
+한국어 · [English installation guide](README.en.md)
+
 **비공식 커뮤니티 프로젝트 · v0.1.0-beta · [설치](#설치-전-확인) · [공기질 판정표](edge/README.md#종합-공기질-등급) · [업데이트와 복구](#업데이트와-복구)**
 
-Qingping Air Monitor 2(CGS2)의 측정값을 **Matter over Wi-Fi**로 SmartThings 허브에 전달합니다. 칭핑 본체에서 센서를 읽고 허브의 Edge 드라이버가 종합 공기질과 등급을 결정한 항목을 표시합니다. Qingping+ 앱도 계속 사용할 수 있고, 설치 후 PC나 NAS를 계속 켜 둘 필요가 없습니다.
+칭핑 에어모니터 2(Qingping Air Monitor 2, CGS2, `cgllc.airm.cgs2`)의 측정값을 **Matter over Wi-Fi**로 삼성 스마트싱스(Samsung SmartThings) 허브에 전달합니다. 칭핑 본체에서 센서를 읽고 허브의 Edge 드라이버가 종합 공기질과 등급을 결정한 항목을 표시합니다. Qingping+ 앱도 계속 사용할 수 있고, 설치 후 PC나 NAS를 계속 켜 둘 필요가 없습니다.
 
-> **English** · Connect a Qingping Air Monitor 2 (CGS2) to SmartThings over Wi-Fi. The Matter server runs on the monitor. A custom Edge driver on the hub reports noise, battery level and the readings behind the overall air quality rating. No separate server is required. The integration ran on firmware `4.5.6_0175` with SmartThings Station. A fresh installation of this unofficial beta still needs end-to-end testing. Setup requires ADB access and the SmartThings CLI. The installation guide and custom labels are in Korean.
+> **English** · The Matter server runs on the monitor. A custom SmartThings Edge driver reports noise, battery level and the readings behind the air quality rating. See the [English guide](README.en.md) for compatibility, installation and recovery. The custom labels in the app are in Korean.
 
 ```text
 칭핑 기본 앱 ── 센서 파일 ── 본체의 Matter 서버 ── Wi-Fi ── SmartThings 허브
