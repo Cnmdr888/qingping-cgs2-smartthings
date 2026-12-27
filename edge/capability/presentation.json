@@ -1,0 +1,11 @@
+{
+  "dashboard": { "states": [], "actions": [] },
+  "detailView": [
+    {
+      "label": "공기질 등급 결정 항목",
+      "displayType": "state",
+      "state": { "label": "{{cause.value}}" }
+    }
+  ],
+  "automation": { "conditions": [], "actions": [] }
+}

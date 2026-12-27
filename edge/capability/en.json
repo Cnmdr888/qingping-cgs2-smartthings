@@ -1,0 +1,11 @@
+{
+  "tag": "en",
+  "label": "공기질 등급 결정 항목",
+  "attributes": {
+    "cause": {
+      "label": "공기질 등급 결정 항목",
+      "displayTemplate": "{{device.label}}의 공기질 등급 결정 항목은 {{value}}입니다."
+    }
+  },
+  "commands": {}
+}

@@ -1,0 +1,6 @@
+matterManufacturer:
+  - id: Qingping-CGS2-DIY
+    deviceLabel: Qingping CGS2
+    vendorId: 0xFFF1
+    productId: 0x8000
+    deviceProfileName: qingping-cgs2

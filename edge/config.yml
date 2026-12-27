@@ -1,0 +1,6 @@
+name: Qingping CGS2 Matter
+packageKey: qingping-cgs2-matter
+permissions:
+  matter: {}
+description: Qingping CGS2 sensors, estimated eTVOC, noise and battery
+vendorSupportInformation: https://github.com/Cnmdr888/qingping-cgs2-smartthings/issues
